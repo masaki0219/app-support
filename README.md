@@ -62,6 +62,10 @@ Published URLs after setup:
 - VBAプログラミング問題集 応用編 support URL: `https://masaki0219.github.io/app-support/vba-programming-advanced/`
 - VBAプログラミング問題集 応用編 privacy policy URL: `https://masaki0219.github.io/app-support/vba-programming-advanced/privacy.html`
 - VBAプログラミング問題集 応用編 terms URL: `https://masaki0219.github.io/app-support/vba-programming-advanced/terms.html`
+- 情報処理安全確保支援士 問題集 2027 marketing URL: `https://masaki0219.github.io/`
+- 情報処理安全確保支援士 問題集 2027 support URL: `https://masaki0219.github.io/app-support/sce/`
+- 情報処理安全確保支援士 問題集 2027 privacy policy URL: `https://masaki0219.github.io/app-support/sce/privacy.html`
+- 情報処理安全確保支援士 問題集 2027 terms URL: `https://masaki0219.github.io/app-support/sce/terms.html`
 
 Do not move existing TaskQuest pages here if they are already used by an approved App Store build.
 Keep TaskQuest support URLs unchanged to avoid unnecessary metadata changes.
