@@ -66,6 +66,10 @@ Published URLs after setup:
 - 情報処理安全確保支援士 問題集 2027 support URL: `https://masaki0219.github.io/app-support/sce/`
 - 情報処理安全確保支援士 問題集 2027 privacy policy URL: `https://masaki0219.github.io/app-support/sce/privacy.html`
 - 情報処理安全確保支援士 問題集 2027 terms URL: `https://masaki0219.github.io/app-support/sce/terms.html`
+- IoTシステム技術検定 問題集 marketing URL: `https://masaki0219.github.io/`
+- IoTシステム技術検定 問題集 support URL: `https://masaki0219.github.io/app-support/iot-system-exam/`
+- IoTシステム技術検定 問題集 privacy policy URL: `https://masaki0219.github.io/app-support/iot-system-exam/privacy.html`
+- IoTシステム技術検定 問題集 terms URL: `https://masaki0219.github.io/app-support/iot-system-exam/terms.html`
 
 Do not move existing TaskQuest pages here if they are already used by an approved App Store build.
 Keep TaskQuest support URLs unchanged to avoid unnecessary metadata changes.
