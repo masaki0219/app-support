@@ -70,6 +70,10 @@ Published URLs after setup:
 - IoTシステム技術検定 問題集 support URL: `https://masaki0219.github.io/app-support/iot-system-exam/`
 - IoTシステム技術検定 問題集 privacy policy URL: `https://masaki0219.github.io/app-support/iot-system-exam/privacy.html`
 - IoTシステム技術検定 問題集 terms URL: `https://masaki0219.github.io/app-support/iot-system-exam/terms.html`
+- J検 情報システム試験 問題集 marketing URL: `https://masaki0219.github.io/`
+- J検 情報システム試験 問題集 support URL: `https://masaki0219.github.io/app-support/jken-information-system/`
+- J検 情報システム試験 問題集 privacy policy URL: `https://masaki0219.github.io/app-support/jken-information-system/privacy.html`
+- J検 情報システム試験 問題集 terms URL: `https://masaki0219.github.io/app-support/jken-information-system/terms.html`
 
 Do not move existing TaskQuest pages here if they are already used by an approved App Store build.
 Keep TaskQuest support URLs unchanged to avoid unnecessary metadata changes.
